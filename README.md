@@ -393,11 +393,11 @@ Enhance the dashboard with more advanced drill-down features.
 
 👨‍💻 Author
 
-Your Name
+Sayed Safin
 
 Aspiring Data Analyst | Power BI | Excel | SQL | Data Visualization
 
-📌 GitHub: Your GitHub Profile
+📌 GitHub: zaydsafin-glitch
 
 ⭐ Support
 

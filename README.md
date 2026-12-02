@@ -341,10 +341,6 @@ The folder structure above is the recommended GitHub organization. Add the corre
 
 ⚙️ How to Use
 
-Clone or download this repository.
-
-git clone https://github.com/YOUR-USERNAME/IMDb-Movie-Analysis-PowerBI.git
-
 Open the project folder.
 
 Download and install Microsoft Power BI Desktop.
